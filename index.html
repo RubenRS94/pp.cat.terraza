@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Set de terraza en ratán – Natura Home</title>
-  <meta name="description" content="Set de terraza en ratán sintético con estructura de aluminio. Resistente al exterior, diseño mediterráneo para disfrutar al aire libre." />
+  <title>Rattan terrace set – Natura Home</title>
+  <meta name="description" content="Rattan terrace set with synthetic rattan and aluminium frame. Weather-resistant, Mediterranean design for outdoor living." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -55,13 +55,11 @@
     .reveal-delay-3 { transition-delay: 0.3s; }
     .reveal-delay-4 { transition-delay: 0.4s; }
 
-    /* TOP BAR */
     .top-bar { background: var(--earth); color: var(--sand); font-size: 0.71rem; font-weight: 400; letter-spacing: 0.09em; padding: 0.55rem 0; }
     .top-bar-inner { display: flex; justify-content: center; align-items: center; gap: 2.5rem; flex-wrap: wrap; }
     .top-bar-item { display: flex; align-items: center; gap: 0.4rem; }
     .top-bar-item svg { flex-shrink: 0; opacity: 0.8; }
 
-    /* HEADER */
     .site-header { position: sticky; top: 0; z-index: 1000; background: var(--warm-white); border-bottom: 1px solid transparent; transition: border-color 0.3s, box-shadow 0.3s; }
     .site-header.scrolled { border-color: var(--sand); box-shadow: var(--shadow-sm); }
     .header-inner { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 1.2rem 0; gap: 1rem; }
@@ -91,7 +89,6 @@
     .mobile-overlay { display: none; position: fixed; inset: 0; background: rgba(26,22,18,0.4); z-index: 1050; backdrop-filter: blur(2px); }
     .mobile-overlay.show { display: block; }
 
-    /* BREADCRUMB */
     .breadcrumb { background: var(--cream); border-bottom: 1px solid var(--sand); padding: 0.75rem 0; }
     .breadcrumb-inner { display: flex; align-items: center; gap: 0.5rem; font-size: 0.74rem; color: var(--taupe); flex-wrap: wrap; }
     .breadcrumb-inner a { color: var(--taupe); transition: color var(--transition); }
@@ -99,11 +96,9 @@
     .breadcrumb-inner .sep { opacity: 0.4; }
     .breadcrumb-inner .current { color: var(--charcoal); }
 
-    /* PRODUCT MAIN */
     .product-section { padding: 3.5rem 0 5rem; background: var(--warm-white); }
     .product-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
 
-    /* GALLERY */
     .product-gallery { position: sticky; top: 100px; }
     .gallery-main { position: relative; aspect-ratio: 4/3; border-radius: var(--radius); overflow: hidden; background: var(--cream); cursor: zoom-in; margin-bottom: 1rem; }
     .gallery-main img { width: 100%; height: 100%; transition: transform 0.5s ease; }
@@ -119,7 +114,6 @@
     .thumb.active { border-color: var(--earth); opacity: 1; }
     .thumb img { width: 100%; height: 100%; }
 
-    /* PRODUCT INFO */
     .product-brand { font-size: 0.68rem; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--rust-accent); margin-bottom: 0.6rem; }
     .product-title { font-family: var(--font-serif); font-size: clamp(1.9rem, 3vw, 2.8rem); font-weight: 300; line-height: 1.15; color: var(--black); margin-bottom: 1rem; }
     .product-rating-row { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1.4rem; flex-wrap: wrap; }
@@ -135,7 +129,6 @@
     .product-price-note { font-size: 0.74rem; color: var(--taupe); margin-top: 0.3rem; }
     .product-desc { font-size: 0.9rem; color: var(--taupe); line-height: 1.85; margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--sand); }
 
-    /* Variantes */
     .variant-block { margin-bottom: 1.6rem; }
     .variant-label { font-size: 0.7rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--charcoal); margin-bottom: 0.7rem; display: flex; align-items: center; gap: 0.5rem; }
     .variant-label span { font-weight: 300; color: var(--taupe); text-transform: none; letter-spacing: 0; }
@@ -145,7 +138,6 @@
     .variant-btn.active { background: var(--earth); border-color: var(--earth); color: var(--cream); }
     .variant-btn.disabled { opacity: 0.35; cursor: not-allowed; text-decoration: line-through; }
 
-    /* Cantidad + CTA */
     .purchase-block { margin-top: 1.6rem; }
     .qty-cta { display: flex; gap: 0.8rem; align-items: center; flex-wrap: wrap; margin-bottom: 1rem; }
     .qty-control { display: flex; align-items: center; border: 1px solid var(--linen); border-radius: var(--radius); overflow: hidden; }
@@ -157,24 +149,20 @@
     .btn-wishlist-full:hover { border-color: var(--rust-accent); color: var(--rust-accent); }
     .buy-now-btn { width: 100%; justify-content: center; height: 44px; font-size: 0.76rem; }
 
-    /* Garantías inline */
     .inline-trust { display: flex; gap: 1.5rem; flex-wrap: wrap; margin-top: 1.4rem; padding-top: 1.4rem; border-top: 1px solid var(--sand); }
     .inline-trust-item { display: flex; align-items: center; gap: 0.45rem; font-size: 0.74rem; color: var(--taupe); }
     .inline-trust-item svg { color: var(--sage); flex-shrink: 0; }
 
-    /* Entrega */
     .delivery-box { background: var(--cream); border: 1px solid var(--sand); border-radius: var(--radius); padding: 1rem 1.2rem; margin-top: 1.4rem; display: flex; align-items: flex-start; gap: 0.8rem; }
     .delivery-box svg { flex-shrink: 0; color: var(--rust-accent); margin-top: 2px; }
     .delivery-box-text { font-size: 0.82rem; line-height: 1.65; }
     .delivery-box-text strong { color: var(--charcoal); font-weight: 500; }
 
-    /* Compartir */
     .share-row { display: flex; align-items: center; gap: 0.7rem; margin-top: 1.6rem; padding-top: 1.4rem; border-top: 1px solid var(--sand); }
     .share-label { font-size: 0.7rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--taupe); }
     .share-btn { width: 32px; height: 32px; background: var(--cream); border: 1px solid var(--sand); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--taupe); cursor: pointer; transition: var(--transition); }
     .share-btn:hover { background: var(--earth); border-color: var(--earth); color: #fff; }
 
-    /* TABS */
     .product-tabs { padding: 5rem 0; background: var(--cream); }
     .tabs-nav { display: flex; gap: 0; border-bottom: 1px solid var(--sand); margin-bottom: 2.8rem; overflow-x: auto; }
     .tab-btn { font-family: var(--font-sans); font-size: 0.78rem; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: var(--taupe); background: none; border: none; padding: 1rem 1.6rem; cursor: pointer; position: relative; white-space: nowrap; transition: color var(--transition); }
@@ -185,7 +173,6 @@
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
 
-    /* Tab descripción */
     .tab-description-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
     .tab-desc-text h3 { font-family: var(--font-serif); font-size: 1.7rem; font-weight: 300; color: var(--black); margin-bottom: 1rem; line-height: 1.2; }
     .tab-desc-text p { font-size: 0.88rem; color: var(--taupe); line-height: 1.9; margin-bottom: 1rem; }
@@ -195,20 +182,17 @@
     .highlight-text { font-size: 0.86rem; color: var(--charcoal); line-height: 1.6; }
     .tab-desc-img { aspect-ratio: 4/5; border-radius: var(--radius); overflow: hidden; }
 
-    /* Tab especificaciones */
     .specs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--sand); border-radius: var(--radius); overflow: hidden; }
     .spec-row { display: flex; align-items: flex-start; gap: 1rem; padding: 1rem 1.4rem; background: var(--warm-white); }
     .spec-key { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--taupe); min-width: 110px; flex-shrink: 0; padding-top: 1px; }
     .spec-val { font-size: 0.86rem; color: var(--charcoal); line-height: 1.6; }
 
-    /* Tab cuidados */
     .care-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
     .care-card { background: var(--warm-white); border: 1px solid var(--sand); border-radius: var(--radius); padding: 1.6rem 1.4rem; text-align: center; }
     .care-icon { font-size: 1.6rem; margin-bottom: 0.8rem; line-height: 1; }
     .care-title { font-family: var(--font-serif); font-size: 1rem; font-weight: 400; color: var(--black); margin-bottom: 0.4rem; }
     .care-text { font-size: 0.8rem; color: var(--taupe); line-height: 1.65; }
 
-    /* REVIEWS */
     .reviews-section { padding: 5rem 0; background: var(--warm-white); }
     .reviews-layout { display: grid; grid-template-columns: 280px 1fr; gap: 4rem; align-items: start; }
     .reviews-summary { position: sticky; top: 110px; }
@@ -238,7 +222,6 @@
     .helpful-btn { background: none; border: 1px solid var(--linen); border-radius: 2rem; padding: 0.22rem 0.7rem; font-family: var(--font-sans); font-size: 0.72rem; color: var(--taupe); cursor: pointer; transition: var(--transition); }
     .helpful-btn:hover { border-color: var(--bark); color: var(--earth); }
 
-    /* RELATED */
     .related-section { padding: 5rem 0; background: var(--cream); }
     .related-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; margin-top: 2.5rem; }
     .product-card { background: var(--warm-white); border-radius: var(--radius); overflow: hidden; transition: box-shadow var(--transition), transform var(--transition); }
@@ -255,7 +238,6 @@
     .add-cart-btn:hover { background: var(--earth); border-color: var(--earth); color: var(--cream); }
     .add-cart-btn.added { background: var(--sage); border-color: var(--sage); color: #fff; }
 
-    /* TRUST EXTENDED */
     .trust-extended { background: var(--charcoal); padding: 4.5rem 0; }
     .trust-extended-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
     .trust-ext-item { padding: 2rem 1.5rem; border: 1px solid rgba(255,255,255,0.07); border-radius: var(--radius); text-align: center; transition: background var(--transition); }
@@ -264,7 +246,6 @@
     .trust-ext-title { font-family: var(--font-serif); font-size: 1.1rem; font-weight: 400; color: var(--cream); margin-bottom: 0.5rem; }
     .trust-ext-text { font-size: 0.81rem; color: var(--taupe); line-height: 1.7; }
 
-    /* FOOTER */
     .site-footer { background: var(--charcoal); color: var(--taupe); padding: 5rem 0 0; }
     .footer-grid { display: grid; grid-template-columns: 1.8fr 1fr 1fr 1.2fr; gap: 2.5rem; padding-bottom: 3.5rem; border-bottom: 1px solid rgba(255,255,255,0.07); }
     .footer-brand .logo-name { color: var(--sand); }
@@ -281,7 +262,6 @@
     .footer-contact-item svg { flex-shrink: 0; margin-top: 2px; }
     .footer-bottom { padding: 1.4rem 0; display: flex; align-items: center; justify-content: space-between; font-size: 0.74rem; color: rgba(181,168,152,0.5); flex-wrap: wrap; gap: 0.5rem; }
 
-    /* RESPONSIVE */
     @media (max-width: 1000px) {
       .product-layout { grid-template-columns: 1fr; gap: 3rem; }
       .product-gallery { position: static; }
@@ -327,15 +307,15 @@
       <div class="top-bar-inner">
         <span class="top-bar-item">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          Envío gratuito en pedidos desde 199€
+          Free shipping on orders over €199
         </span>
         <span class="top-bar-item">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          Pago 100% seguro
+          100% secure payment
         </span>
         <span class="top-bar-item">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-          Atención personalizada · Lun–Vie 9h–19h
+          Personal support · Mon–Fri 9am–7pm
         </span>
       </div>
     </div>
@@ -347,27 +327,27 @@
       <div class="header-inner">
         <a href="index.html" class="logo">
           <span class="logo-name">Natura Home</span>
-          <span class="logo-tagline">Muebles con alma</span>
+          <span class="logo-tagline">Furniture with soul</span>
         </a>
         <nav class="main-nav">
-          <a href="index.html">Inicio</a>
-          <a href="hogar.html">Hogar</a>
-          <a href="bano.html">Baño</a>
-          <a href="terraza-jardin.html" class="active">Terraza y jardín</a>
-          <a href="contacto.html">Contacto</a>
+          <a href="index.html">Home</a>
+          <a href="hogar.html">Living</a>
+          <a href="bano.html">Bathroom</a>
+          <a href="terraza-jardin.html" class="active">Terrace &amp; Garden</a>
+          <a href="contacto.html">Contact</a>
         </nav>
         <div class="header-actions">
-          <button class="header-icon-btn" aria-label="Buscar">
+          <button class="header-icon-btn" aria-label="Search">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
           </button>
-          <button class="header-icon-btn" aria-label="Favoritos">
+          <button class="header-icon-btn" aria-label="Wishlist">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
           </button>
-          <a href="carrito.html" class="header-icon-btn" aria-label="Carrito">
+          <a href="carrito.html" class="header-icon-btn" aria-label="Cart">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
             <span class="cart-count" id="cartCount">0</span>
           </a>
-          <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menú" aria-expanded="false">
+          <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
             <span></span><span></span><span></span>
           </button>
         </div>
@@ -379,11 +359,11 @@
   <nav class="mobile-nav" id="mobileNav">
     <button class="mobile-nav-close" id="mobileNavClose">✕</button>
     <ul>
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="hogar.html">Hogar</a></li>
-      <li><a href="bano.html">Baño</a></li>
-      <li><a href="terraza-jardin.html">Terraza y jardín</a></li>
-      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="hogar.html">Living</a></li>
+      <li><a href="bano.html">Bathroom</a></li>
+      <li><a href="terraza-jardin.html">Terrace &amp; Garden</a></li>
+      <li><a href="contacto.html">Contact</a></li>
     </ul>
   </nav>
 
@@ -393,13 +373,13 @@
     <div class="breadcrumb">
       <div class="container">
         <div class="breadcrumb-inner">
-          <a href="index.html">Inicio</a>
+          <a href="index.html">Home</a>
           <span class="sep">›</span>
-          <a href="terraza-jardin.html">Terraza y jardín</a>
+          <a href="terraza-jardin.html">Terrace &amp; Garden</a>
           <span class="sep">›</span>
-          <a href="#">Conjuntos</a>
+          <a href="#">Sets</a>
           <span class="sep">›</span>
-          <span class="current">Set de terraza en ratán</span>
+          <span class="current">Rattan terrace set</span>
         </div>
       </div>
     </div>
@@ -409,29 +389,29 @@
       <div class="container">
         <div class="product-layout">
 
-          <!-- GALERÍA -->
+          <!-- GALLERY -->
           <div class="product-gallery">
             <div class="gallery-main" id="galleryMain">
               <img id="mainImg"
                 src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=900&q=85&auto=format&fit=crop"
-                alt="Set de terraza en ratán – vista principal" />
-              <span class="gallery-badge">Nuevo</span>
-              <button class="gallery-wishlist" id="galleryWishlist" aria-label="Añadir a favoritos">
+                alt="Rattan terrace set – main view" />
+              <span class="gallery-badge">New</span>
+              <button class="gallery-wishlist" id="galleryWishlist" aria-label="Add to wishlist">
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </button>
             </div>
             <div class="gallery-thumbs">
               <div class="thumb active" data-src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=900&q=85&auto=format&fit=crop">
-                <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=200&q=70&auto=format&fit=crop" alt="Vista 1" />
+                <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=200&q=70&auto=format&fit=crop" alt="View 1" />
               </div>
               <div class="thumb" data-src="https://images.unsplash.com/photo-1558882224-dda166733046?w=900&q=85&auto=format&fit=crop">
-                <img src="https://images.unsplash.com/photo-1558882224-dda166733046?w=200&q=70&auto=format&fit=crop" alt="Vista 2" />
+                <img src="https://images.unsplash.com/photo-1558882224-dda166733046?w=200&q=70&auto=format&fit=crop" alt="View 2" />
               </div>
               <div class="thumb" data-src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=900&q=85&auto=format&fit=crop">
-                <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=200&q=70&auto=format&fit=crop" alt="Vista 3" />
+                <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=200&q=70&auto=format&fit=crop" alt="View 3" />
               </div>
               <div class="thumb" data-src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=900&q=85&auto=format&fit=crop">
-                <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=200&q=70&auto=format&fit=crop" alt="Vista 4" />
+                <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=200&q=70&auto=format&fit=crop" alt="View 4" />
               </div>
             </div>
           </div>
@@ -439,45 +419,45 @@
           <!-- INFO -->
           <div class="product-info">
 
-            <p class="product-brand">Natura Home · Colección Exterior Mediterráneo</p>
-            <h1 class="product-title">Set de terraza en ratán</h1>
+            <p class="product-brand">Natura Home · Mediterranean Outdoor Collection</p>
+            <h1 class="product-title">Rattan terrace set</h1>
 
             <div class="product-rating-row">
               <span class="stars">★★★★★</span>
               <span class="rating-score">4.8</span>
-              <span class="rating-count">(19 valoraciones)</span>
+              <span class="rating-count">(19 reviews)</span>
               <span class="rating-sep">·</span>
-              <span class="in-stock">En stock</span>
+              <span class="in-stock">In stock</span>
             </div>
 
             <div class="product-price-block">
-              <span class="product-price-main">698€</span>
-              <p class="product-price-note">IVA incluido · Envío gratuito a toda la península</p>
+              <span class="product-price-main">€698</span>
+              <p class="product-price-note">VAT included · Free shipping across mainland Spain</p>
             </div>
 
             <p class="product-desc">
-              Conjunto de sofá de 2 plazas y dos sillones en ratán sintético con estructura de aluminio lacado. Resistente a los rayos UV y a la lluvia. Incluye cojines de asiento en tejido de secado rápido color arena. Ideal para terrazas, porches y jardines.
+              2-seater sofa and two armchairs in synthetic rattan with powder-coated aluminium frame. UV-resistant and rainproof. Includes seat cushions in quick-dry sand-coloured fabric. Ideal for terraces, porches and gardens.
             </p>
 
-            <!-- Composición del set -->
+            <!-- Set composition -->
             <div class="variant-block">
-              <p class="variant-label">Composición del set</p>
+              <p class="variant-label">Set composition</p>
               <div class="variant-options" id="setOptions">
-                <button class="variant-btn active" data-set="basico">Sofá 2P + 2 sillones</button>
-                <button class="variant-btn" data-set="completo">Set completo + mesa (+120€)</button>
+                <button class="variant-btn active" data-set="basic">2-seater sofa + 2 armchairs</button>
+                <button class="variant-btn" data-set="full">Full set + coffee table (+€120)</button>
               </div>
             </div>
 
-            <!-- Tejido cojines -->
+            <!-- Cushion fabric -->
             <div class="variant-block">
-              <p class="variant-label">Tejido de cojines <span>— Arena</span></p>
+              <p class="variant-label">Cushion fabric <span>— Sand</span></p>
               <div style="display:flex;align-items:center;gap:0.7rem;margin-top:0.2rem">
                 <div style="width:24px;height:24px;border-radius:50%;background:#E8DDD0;border:2px solid var(--earth);box-shadow:0 0 0 2px var(--warm-white),0 0 0 4px var(--earth)"></div>
-                <span style="font-size:0.84rem;color:var(--charcoal)">Arena</span>
+                <span style="font-size:0.84rem;color:var(--charcoal)">Sand</span>
               </div>
             </div>
 
-            <!-- Cantidad + CTA -->
+            <!-- Qty + CTA -->
             <div class="purchase-block">
               <div class="qty-cta">
                 <div class="qty-control">
@@ -487,50 +467,50 @@
                 </div>
                 <button class="btn btn-dark btn-cart" id="addCartBtn">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                  Añadir al carrito
+                  Add to cart
                 </button>
-                <button class="btn-wishlist-full" id="wishlistBtn" aria-label="Favoritos">
+                <button class="btn-wishlist-full" id="wishlistBtn" aria-label="Wishlist">
                   <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
                 </button>
               </div>
-              <button class="btn btn-outline buy-now-btn">Comprar ahora</button>
+              <button class="btn btn-outline buy-now-btn">Buy now</button>
             </div>
 
-            <!-- Garantías inline -->
+            <!-- Inline trust -->
             <div class="inline-trust">
               <span class="inline-trust-item">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-                Entrega 5–10 días
+                Delivery 5–10 days
               </span>
               <span class="inline-trust-item">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-4.74"/></svg>
-                30 días devolución
+                30-day returns
               </span>
               <span class="inline-trust-item">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                Garantía 2 años
+                2-year warranty
               </span>
             </div>
 
-            <!-- Entrega estimada -->
+            <!-- Estimated delivery -->
             <div class="delivery-box">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
               <p class="delivery-box-text">
-                <strong>Entrega estimada: 20–27 jun.</strong><br>
-                Pedidos antes de las 14:00 h salen el mismo día. Envío gratuito a toda la península.
+                <strong>Estimated delivery: 20–27 Jun.</strong><br>
+                Orders placed before 2:00 pm ship the same day. Free delivery across mainland Spain.
               </p>
             </div>
 
-            <!-- Compartir -->
+            <!-- Share -->
             <div class="share-row">
-              <span class="share-label">Compartir</span>
+              <span class="share-label">Share</span>
               <button class="share-btn" aria-label="Pinterest" title="Pinterest">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.63-.31-1.56c0-1.46.85-2.55 1.9-2.55.9 0 1.33.67 1.33 1.48 0 .9-.57 2.25-.87 3.5-.25 1.05.52 1.9 1.55 1.9 1.86 0 3.1-2.4 3.1-5.25 0-2.16-1.46-3.67-3.54-3.67-2.41 0-3.83 1.81-3.83 3.68 0 .73.28 1.51.63 1.93a.25.25 0 0 1 .06.24c-.06.27-.21.85-.24.97-.04.16-.13.19-.3.11-1.12-.52-1.82-2.16-1.82-3.48 0-2.83 2.06-5.43 5.93-5.43 3.11 0 5.53 2.22 5.53 5.18 0 3.09-1.95 5.58-4.65 5.58-.91 0-1.76-.47-2.05-1.03l-.56 2.07c-.2.78-.75 1.75-1.12 2.35.84.26 1.73.4 2.65.4 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
               </button>
               <button class="share-btn" aria-label="Instagram" title="Instagram">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
               </button>
-              <button class="share-btn" aria-label="Copiar enlace" id="copyLinkBtn">
+              <button class="share-btn" aria-label="Copy link" id="copyLinkBtn">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
               </button>
             </div>
@@ -544,105 +524,105 @@
     <section class="product-tabs">
       <div class="container">
         <nav class="tabs-nav" role="tablist">
-          <button class="tab-btn active" role="tab" data-tab="descripcion">Descripción</button>
-          <button class="tab-btn" role="tab" data-tab="especificaciones">Especificaciones</button>
-          <button class="tab-btn" role="tab" data-tab="cuidados">Cuidados</button>
+          <button class="tab-btn active" role="tab" data-tab="descripcion">Description</button>
+          <button class="tab-btn" role="tab" data-tab="especificaciones">Specifications</button>
+          <button class="tab-btn" role="tab" data-tab="cuidados">Care</button>
         </nav>
 
-        <!-- DESCRIPCIÓN -->
+        <!-- DESCRIPTION -->
         <div class="tab-panel active" id="tab-descripcion">
           <div class="tab-description-layout reveal">
             <div class="tab-desc-text">
-              <h3>El exterior como una estancia más</h3>
+              <h3>The outdoors as another room in your home</h3>
               <p>
-                El Set de terraza en ratán nace de la convicción de que el exterior merece el mismo cuidado que el interior. Fabricado con ratán sintético de alta densidad sobre estructura de aluminio lacado en polvo, este conjunto está diseñado para resistir el paso del tiempo sin perder elegancia.
+                The Rattan terrace set was born from the belief that outdoor spaces deserve the same care as indoor ones. Made from high-density synthetic rattan over a powder-coated aluminium frame, this set is designed to stand the test of time without losing its elegance.
               </p>
               <p>
-                Los cojines de asiento, confeccionados en tejido de secado rápido, aportan confort y pueden dejarse a la intemperie sin preocupaciones. Su diseño de líneas limpias y paleta de colores naturales lo integra en cualquier estilo de terraza, jardín o porche.
+                The seat cushions, made from quick-dry fabric, provide comfort and can be left outdoors without worry. Its clean lines and natural colour palette blend seamlessly into any terrace, garden or porch style.
               </p>
               <div class="tab-desc-highlights">
                 <div class="highlight-item">
                   <div class="highlight-dot"></div>
-                  <p class="highlight-text">Ratán sintético PE de alta densidad, resistente a rayos UV y a la decoloración</p>
+                  <p class="highlight-text">High-density PE synthetic rattan, UV-resistant and fade-proof</p>
                 </div>
                 <div class="highlight-item">
                   <div class="highlight-dot"></div>
-                  <p class="highlight-text">Estructura de aluminio lacado al polvo, anticorrosión y ligera</p>
+                  <p class="highlight-text">Powder-coated aluminium frame — rust-proof and lightweight</p>
                 </div>
                 <div class="highlight-item">
                   <div class="highlight-dot"></div>
-                  <p class="highlight-text">Cojines en tejido olefín de secado rápido, lavables a máquina</p>
+                  <p class="highlight-text">Olefin quick-dry cushions, machine-washable</p>
                 </div>
                 <div class="highlight-item">
                   <div class="highlight-dot"></div>
-                  <p class="highlight-text">Diseño apilable para facilitar el almacenaje en invierno</p>
+                  <p class="highlight-text">Stackable design for easy winter storage</p>
                 </div>
                 <div class="highlight-item">
                   <div class="highlight-dot"></div>
-                  <p class="highlight-text">Compatible con funda de protección para exterior (disponible por separado)</p>
+                  <p class="highlight-text">Compatible with outdoor protective cover (sold separately)</p>
                 </div>
               </div>
             </div>
             <div class="tab-desc-img reveal reveal-delay-2">
               <img
                 src="https://images.unsplash.com/photo-1558882224-dda166733046?w=800&q=80&auto=format&fit=crop"
-                alt="Detalle conjunto terraza ratán"
+                alt="Rattan terrace set detail"
                 loading="lazy"
               />
             </div>
           </div>
         </div>
 
-        <!-- ESPECIFICACIONES -->
+        <!-- SPECIFICATIONS -->
         <div class="tab-panel" id="tab-especificaciones">
           <div class="specs-grid reveal">
-            <div class="spec-row"><span class="spec-key">Composición</span><span class="spec-val">Sofá 2 plazas + 2 sillones (mesa opcional)</span></div>
-            <div class="spec-row"><span class="spec-key">Material</span><span class="spec-val">Ratán PE sintético + estructura aluminio lacado</span></div>
-            <div class="spec-row"><span class="spec-key">Sofá 2P medidas</span><span class="spec-val">155 × 75 × 70 cm (Ancho × Fondo × Alto)</span></div>
-            <div class="spec-row"><span class="spec-key">Sillón medidas</span><span class="spec-val">75 × 75 × 70 cm (por unidad)</span></div>
-            <div class="spec-row"><span class="spec-key">Cojines</span><span class="spec-val">Tejido olefín color arena, relleno fibra hueca, lavables</span></div>
-            <div class="spec-row"><span class="spec-key">Resistencia UV</span><span class="spec-val">Clasificación UPF 50+, sin decoloración garantizada 3 años</span></div>
-            <div class="spec-row"><span class="spec-key">Peso sofá</span><span class="spec-val">14 kg · Peso sillón: 8 kg</span></div>
-            <div class="spec-row"><span class="spec-key">Carga máx.</span><span class="spec-val">120 kg por asiento</span></div>
-            <div class="spec-row"><span class="spec-key">Acabado</span><span class="spec-val">Ratán color grafito · Estructura color antracita</span></div>
-            <div class="spec-row"><span class="spec-key">Montaje</span><span class="spec-val">Sin herramientas · Instrucciones incluidas</span></div>
-            <div class="spec-row"><span class="spec-key">Garantía</span><span class="spec-val">2 años estructura · 1 año cojines y tejido</span></div>
-            <div class="spec-row"><span class="spec-key">Referencia</span><span class="spec-val">NH-TJ-SET-RAT-2P</span></div>
+            <div class="spec-row"><span class="spec-key">Composition</span><span class="spec-val">2-seater sofa + 2 armchairs (coffee table optional)</span></div>
+            <div class="spec-row"><span class="spec-key">Material</span><span class="spec-val">Synthetic PE rattan + powder-coated aluminium frame</span></div>
+            <div class="spec-row"><span class="spec-key">Sofa size</span><span class="spec-val">155 × 75 × 70 cm (W × D × H)</span></div>
+            <div class="spec-row"><span class="spec-key">Armchair size</span><span class="spec-val">75 × 75 × 70 cm (each)</span></div>
+            <div class="spec-row"><span class="spec-key">Cushions</span><span class="spec-val">Sand-coloured olefin fabric, hollow fibre filling, washable</span></div>
+            <div class="spec-row"><span class="spec-key">UV resistance</span><span class="spec-val">UPF 50+ rating, fade-free guarantee for 3 years</span></div>
+            <div class="spec-row"><span class="spec-key">Sofa weight</span><span class="spec-val">14 kg · Armchair weight: 8 kg</span></div>
+            <div class="spec-row"><span class="spec-key">Max. load</span><span class="spec-val">120 kg per seat</span></div>
+            <div class="spec-row"><span class="spec-key">Finish</span><span class="spec-val">Graphite rattan · Anthracite frame</span></div>
+            <div class="spec-row"><span class="spec-key">Assembly</span><span class="spec-val">Tool-free · Instructions included</span></div>
+            <div class="spec-row"><span class="spec-key">Warranty</span><span class="spec-val">2-year frame warranty · 1-year cushion &amp; fabric warranty</span></div>
+            <div class="spec-row"><span class="spec-key">Reference</span><span class="spec-val">NH-TJ-SET-RAT-2P</span></div>
           </div>
         </div>
 
-        <!-- CUIDADOS -->
+        <!-- CARE -->
         <div class="tab-panel" id="tab-cuidados">
           <div class="care-grid reveal">
             <div class="care-card">
               <div class="care-icon">🧽</div>
-              <h4 class="care-title">Limpieza del ratán</h4>
-              <p class="care-text">Limpia con un paño húmedo y jabón neutro. Para suciedad incrustada usa un cepillo suave. Aclara con agua y deja secar al aire.</p>
+              <h4 class="care-title">Cleaning the rattan</h4>
+              <p class="care-text">Wipe with a damp cloth and mild soap. For ingrained dirt use a soft brush. Rinse with water and leave to air-dry.</p>
             </div>
             <div class="care-card">
               <div class="care-icon">☀️</div>
-              <h4 class="care-title">Exposición solar</h4>
-              <p class="care-text">El ratán PE resiste el sol sin decolorarse. Aun así, evita dejar los cojines bajo lluvia prolongada o sol intenso continuo para prolongar su vida.</p>
+              <h4 class="care-title">Sun exposure</h4>
+              <p class="care-text">PE rattan withstands sunlight without fading. Even so, avoid leaving cushions in prolonged heavy rain or constant intense sun to extend their life.</p>
             </div>
             <div class="care-card">
               <div class="care-icon">🌧️</div>
-              <h4 class="care-title">Lluvia e invierno</h4>
-              <p class="care-text">Recoge los cojines en días de lluvia intensa. En invierno guarda los cojines en interior y usa una funda de protección para la estructura.</p>
+              <h4 class="care-title">Rain &amp; winter storage</h4>
+              <p class="care-text">Bring cushions in during heavy rain. In winter, store cushions indoors and use a protective cover for the frame.</p>
             </div>
             <div class="care-card">
               <div class="care-icon">🧺</div>
-              <h4 class="care-title">Lavado de cojines</h4>
-              <p class="care-text">Las fundas de los cojines son extraíbles y lavables a máquina a 30°C. No usar secadora. Secar a la sombra para evitar decoloración.</p>
+              <h4 class="care-title">Washing cushion covers</h4>
+              <p class="care-text">Cushion covers are removable and machine-washable at 30°C. Do not tumble dry. Dry in the shade to prevent fading.</p>
             </div>
             <div class="care-card">
               <div class="care-icon">🔧</div>
-              <h4 class="care-title">Estructura de aluminio</h4>
-              <p class="care-text">Limpia con paño húmedo. Si aparece suciedad adherida usa un limpiador suave no abrasivo. El aluminio lacado no requiere tratamientos especiales.</p>
+              <h4 class="care-title">Aluminium frame</h4>
+              <p class="care-text">Wipe with a damp cloth. For stubborn dirt use a gentle non-abrasive cleaner. The powder-coated aluminium requires no special treatment.</p>
             </div>
             <div class="care-card">
               <div class="care-icon">📦</div>
-              <h4 class="care-title">Almacenaje</h4>
-              <p class="care-text">Los sillones son apilables para facilitar el almacenaje. Guarda el sofá en posición vertical apoyado en la pared para ahorrar espacio en invierno.</p>
+              <h4 class="care-title">Storage</h4>
+              <p class="care-text">The armchairs are stackable for easy storage. Store the sofa upright against a wall to save space in winter.</p>
             </div>
           </div>
         </div>
@@ -656,10 +636,10 @@
         <div class="reviews-layout">
 
           <div class="reviews-summary reveal">
-            <span class="section-label">Valoraciones</span>
+            <span class="section-label">Reviews</span>
             <div class="reviews-score">4.8</div>
             <div class="stars-big">★★★★★</div>
-            <p class="reviews-score-sub">Basado en 19 valoraciones verificadas</p>
+            <p class="reviews-score-sub">Based on 19 verified reviews</p>
             <div class="review-bars">
               <div class="review-bar-row"><span class="bar-label">5</span><div class="bar-track"><div class="bar-fill" style="width:80%"></div></div><span class="bar-count">15</span></div>
               <div class="review-bar-row"><span class="bar-label">4</span><div class="bar-track"><div class="bar-fill" style="width:15%"></div></div><span class="bar-count">3</span></div>
@@ -667,7 +647,7 @@
               <div class="review-bar-row"><span class="bar-label">2</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span class="bar-count">0</span></div>
               <div class="review-bar-row"><span class="bar-label">1</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span class="bar-count">0</span></div>
             </div>
-            <button class="write-review-btn">Escribir valoración</button>
+            <button class="write-review-btn">Write a review</button>
           </div>
 
           <div class="reviews-list reveal reveal-delay-1">
@@ -678,18 +658,18 @@
                   <div class="reviewer-avatar">A</div>
                   <div>
                     <p class="reviewer-name">Ana T.</p>
-                    <p class="reviewer-date">8 de mayo de 2025</p>
+                    <p class="reviewer-date">8 May 2025</p>
                   </div>
                 </div>
                 <span class="review-verified">
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  Compra verificada
+                  Verified purchase
                 </span>
               </div>
               <div class="review-stars">★★★★★</div>
-              <p class="review-title">Ha transformado nuestra terraza</p>
-              <p class="review-text">Desde que llegó el conjunto no hemos vuelto a entrar a casa en todo el fin de semana. La calidad es excelente: el ratán es robusto, los cojines muy cómodos y el montaje fue cosa de 20 minutos. Ha aguantado ya dos lluvias y está como el primer día.</p>
-              <div class="review-helpful">¿Te ha resultado útil? <button class="helpful-btn">👍 Sí (11)</button></div>
+              <p class="review-title">It's transformed our terrace</p>
+              <p class="review-text">Since it arrived we haven't been inside all weekend. The quality is excellent: the rattan is sturdy, the cushions are very comfortable and assembly took about 20 minutes. It's already survived two downpours and looks as good as new.</p>
+              <div class="review-helpful">Was this helpful? <button class="helpful-btn">👍 Yes (11)</button></div>
             </div>
 
             <div class="review-card">
@@ -698,18 +678,18 @@
                   <div class="reviewer-avatar" style="background:var(--sage)">C</div>
                   <div>
                     <p class="reviewer-name">Carlos M.</p>
-                    <p class="reviewer-date">21 de abril de 2025</p>
+                    <p class="reviewer-date">21 April 2025</p>
                   </div>
                 </div>
                 <span class="review-verified">
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  Compra verificada
+                  Verified purchase
                 </span>
               </div>
               <div class="review-stars">★★★★★</div>
-              <p class="review-title">Relación calidad-precio inmejorable</p>
-              <p class="review-text">Compré el set completo con la mesa. El conjunto es precioso y parece mucho más caro de lo que es. La estructura de aluminio es sólida y el color no ha cambiado nada pese al sol directo. El equipo de atención al cliente fue muy amable al resolver mis dudas previas.</p>
-              <div class="review-helpful">¿Te ha resultado útil? <button class="helpful-btn">👍 Sí (7)</button></div>
+              <p class="review-title">Unbeatable value for money</p>
+              <p class="review-text">I bought the full set with the coffee table. It looks stunning and seems far more expensive than it is. The aluminium frame is solid and the colour hasn't changed at all despite direct sunlight. The customer service team was very helpful when I had questions before ordering.</p>
+              <div class="review-helpful">Was this helpful? <button class="helpful-btn">👍 Yes (7)</button></div>
             </div>
 
             <div class="review-card">
@@ -718,18 +698,18 @@
                   <div class="reviewer-avatar" style="background:var(--bark)">S</div>
                   <div>
                     <p class="reviewer-name">Sofía R.</p>
-                    <p class="reviewer-date">5 de marzo de 2025</p>
+                    <p class="reviewer-date">5 March 2025</p>
                   </div>
                 </div>
                 <span class="review-verified">
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                  Compra verificada
+                  Verified purchase
                 </span>
               </div>
               <div class="review-stars">★★★★</div>
-              <p class="review-title">Muy buen producto, cojines algo justos</p>
-              <p class="review-text">El conjunto es sólido y queda precioso en mi jardín. Le pongo 4 estrellas porque los cojines me parecen algo finitos para largas sobremesas. Lo solucioané con una funda adicional. La estructura en cambio es perfecta y el diseño muy cuidado.</p>
-              <div class="review-helpful">¿Te ha resultado útil? <button class="helpful-btn">👍 Sí (4)</button></div>
+              <p class="review-title">Great product, cushions a bit thin</p>
+              <p class="review-text">The set is solid and looks beautiful in my garden. I'm giving it 4 stars because the cushions feel a bit thin for long meals outdoors — I solved it with an extra cover. The frame itself is perfect and the design is very well thought out.</p>
+              <div class="review-helpful">Was this helpful? <button class="helpful-btn">👍 Yes (4)</button></div>
             </div>
 
           </div>
@@ -741,23 +721,23 @@
     <section class="related-section">
       <div class="container">
         <div style="text-align:center;margin-bottom:2.5rem" class="reveal">
-          <span class="section-label">Completa tu terraza</span>
-          <h2 class="section-title">También te puede gustar</h2>
+          <span class="section-label">Complete your terrace</span>
+          <h2 class="section-title">You may also like</h2>
         </div>
         <div class="related-grid">
 
           <article class="product-card reveal reveal-delay-1">
             <a href="producto-terraza.html">
               <div class="product-card-img">
-                <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=500&q=80&auto=format&fit=crop" alt="Mesa auxiliar exterior" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=500&q=80&auto=format&fit=crop" alt="Outdoor side table" loading="lazy" />
               </div>
             </a>
             <div class="product-card-body">
-              <p class="product-card-cat">Mesas y sillas</p>
-              <h3 class="product-card-name">Mesa auxiliar exterior</h3>
+              <p class="product-card-cat">Tables &amp; chairs</p>
+              <h3 class="product-card-name">Outdoor side table</h3>
               <div class="product-card-footer">
-                <span class="product-card-price">219€</span>
-                <button class="add-cart-btn">Añadir</button>
+                <span class="product-card-price">€219</span>
+                <button class="add-cart-btn">Add</button>
               </div>
             </div>
           </article>
@@ -765,15 +745,15 @@
           <article class="product-card reveal reveal-delay-2">
             <a href="producto-terraza.html">
               <div class="product-card-img">
-                <img src="https://images.unsplash.com/photo-1558882224-dda166733046?w=500&q=80&auto=format&fit=crop" alt="Tumbona de jardín" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1558882224-dda166733046?w=500&q=80&auto=format&fit=crop" alt="Garden sun lounger" loading="lazy" />
               </div>
             </a>
             <div class="product-card-body">
-              <p class="product-card-cat">Tumbonas</p>
-              <h3 class="product-card-name">Tumbona de jardín</h3>
+              <p class="product-card-cat">Sun loungers</p>
+              <h3 class="product-card-name">Garden sun lounger</h3>
               <div class="product-card-footer">
-                <span class="product-card-price">385€</span>
-                <button class="add-cart-btn">Añadir</button>
+                <span class="product-card-price">€385</span>
+                <button class="add-cart-btn">Add</button>
               </div>
             </div>
           </article>
@@ -781,15 +761,15 @@
           <article class="product-card reveal reveal-delay-3">
             <a href="producto-terraza.html">
               <div class="product-card-img">
-                <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=500&q=80&auto=format&fit=crop" alt="Conjunto lounge exterior" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=500&q=80&auto=format&fit=crop" alt="Outdoor lounge set" loading="lazy" />
               </div>
             </a>
             <div class="product-card-body">
-              <p class="product-card-cat">Conjuntos</p>
-              <h3 class="product-card-name">Conjunto lounge exterior</h3>
+              <p class="product-card-cat">Sets</p>
+              <h3 class="product-card-name">Outdoor lounge set</h3>
               <div class="product-card-footer">
-                <span class="product-card-price">890€</span>
-                <button class="add-cart-btn">Añadir</button>
+                <span class="product-card-price">€890</span>
+                <button class="add-cart-btn">Add</button>
               </div>
             </div>
           </article>
@@ -797,15 +777,15 @@
           <article class="product-card reveal reveal-delay-4">
             <a href="producto-terraza.html">
               <div class="product-card-img">
-                <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=500&q=80&auto=format&fit=crop" alt="Set faroles solares" loading="lazy" />
+                <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=500&q=80&auto=format&fit=crop" alt="Solar lantern set" loading="lazy" />
               </div>
             </a>
             <div class="product-card-body">
-              <p class="product-card-cat">Accesorios</p>
-              <h3 class="product-card-name">Set faroles solares</h3>
+              <p class="product-card-cat">Accessories</p>
+              <h3 class="product-card-name">Solar lantern set</h3>
               <div class="product-card-footer">
-                <span class="product-card-price">79€</span>
-                <button class="add-cart-btn">Añadir</button>
+                <span class="product-card-price">€79</span>
+                <button class="add-cart-btn">Add</button>
               </div>
             </div>
           </article>
@@ -822,29 +802,29 @@
             <div class="trust-ext-icon">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
             </div>
-            <h3 class="trust-ext-title">Entrega cuidada</h3>
-            <p class="trust-ext-text">Embalaje reforzado para muebles de exterior. Entrega en 5–10 días sin daños.</p>
+            <h3 class="trust-ext-title">Careful delivery</h3>
+            <p class="trust-ext-text">Reinforced packaging for outdoor furniture. Delivered without damage in 5–10 days.</p>
           </div>
           <div class="trust-ext-item reveal reveal-delay-2">
             <div class="trust-ext-icon">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
-            <h3 class="trust-ext-title">Resistencia garantizada</h3>
-            <p class="trust-ext-text">Materiales tratados para sol, lluvia y uso intensivo al exterior durante años.</p>
+            <h3 class="trust-ext-title">Guaranteed durability</h3>
+            <p class="trust-ext-text">Materials built to withstand sun, rain and heavy outdoor use for years.</p>
           </div>
           <div class="trust-ext-item reveal reveal-delay-3">
             <div class="trust-ext-icon">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-4.74"/></svg>
             </div>
-            <h3 class="trust-ext-title">30 días devolución</h3>
-            <p class="trust-ext-text">Si no encaja en tu espacio, te recogemos sin coste y sin preguntas.</p>
+            <h3 class="trust-ext-title">30-day returns</h3>
+            <p class="trust-ext-text">If it doesn't fit your space, we'll collect it at no cost and no questions asked.</p>
           </div>
           <div class="trust-ext-item reveal reveal-delay-4">
             <div class="trust-ext-icon">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
             </div>
-            <h3 class="trust-ext-title">Asesoramiento gratis</h3>
-            <p class="trust-ext-text">¿Dudas sobre medidas o composición? Escríbenos y te ayudamos a elegir.</p>
+            <h3 class="trust-ext-title">Free advice</h3>
+            <p class="trust-ext-text">Questions about sizes or set options? Get in touch and we'll help you choose.</p>
           </div>
         </div>
       </div>
@@ -859,9 +839,9 @@
         <div class="footer-brand">
           <a href="index.html" class="logo">
             <span class="logo-name">Natura Home</span>
-            <span class="logo-tagline">Muebles con alma</span>
+            <span class="logo-tagline">Furniture with soul</span>
           </a>
-          <p class="footer-brand-desc">Tienda de muebles artesanales y de diseño. Seleccionamos cada pieza para que encuentres el equilibrio entre belleza, calidad y funcionalidad.</p>
+          <p class="footer-brand-desc">A store for artisan and designer furniture. We handpick every piece so you can find the perfect balance between beauty, quality and functionality.</p>
           <div class="footer-social">
             <a href="#" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
             <a href="#" aria-label="Pinterest"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.63-.31-1.56c0-1.46.85-2.55 1.9-2.55.9 0 1.33.67 1.33 1.48 0 .9-.57 2.25-.87 3.5-.25 1.05.52 1.9 1.55 1.9 1.86 0 3.1-2.4 3.1-5.25 0-2.16-1.46-3.67-3.54-3.67-2.41 0-3.83 1.81-3.83 3.68 0 .73.28 1.51.63 1.93a.25.25 0 0 1 .06.24c-.06.27-.21.85-.24.97-.04.16-.13.19-.3.11-1.12-.52-1.82-2.16-1.82-3.48 0-2.83 2.06-5.43 5.93-5.43 3.11 0 5.53 2.22 5.53 5.18 0 3.09-1.95 5.58-4.65 5.58-.91 0-1.76-.47-2.05-1.03l-.56 2.07c-.2.78-.75 1.75-1.12 2.35.84.26 1.73.4 2.65.4 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg></a>
@@ -869,22 +849,22 @@
           </div>
         </div>
         <div>
-          <p class="footer-col-title">Tienda</p>
+          <p class="footer-col-title">Shop</p>
           <nav class="footer-links">
-            <a href="index.html">Inicio</a><a href="hogar.html">Hogar</a>
-            <a href="bano.html">Baño</a><a href="terraza-jardin.html">Terraza y jardín</a>
-            <a href="contacto.html">Contacto</a>
+            <a href="index.html">Home</a><a href="hogar.html">Living</a>
+            <a href="bano.html">Bathroom</a><a href="terraza-jardin.html">Terrace &amp; Garden</a>
+            <a href="contacto.html">Contact</a>
           </nav>
         </div>
         <div>
-          <p class="footer-col-title">Ayuda</p>
+          <p class="footer-col-title">Help</p>
           <nav class="footer-links">
-            <a href="#">Envíos y plazos</a><a href="#">Devoluciones</a>
-            <a href="#">Garantía</a><a href="#">Preguntas frecuentes</a>
+            <a href="#">Shipping &amp; delivery</a><a href="#">Returns</a>
+            <a href="#">Warranty</a><a href="#">FAQ</a>
           </nav>
         </div>
         <div>
-          <p class="footer-col-title">Contacto</p>
+          <p class="footer-col-title">Contact</p>
           <div class="footer-contact-item">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             <span>hola@naturahome.es</span>
@@ -895,13 +875,13 @@
           </div>
           <div class="footer-contact-item">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <span>Lun–Vie · 9h – 19h</span>
+            <span>Mon–Fri · 9am – 7pm</span>
           </div>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2025 Natura Home · Todos los derechos reservados</span>
-        <span><a href="#" style="color:inherit;text-decoration:underline">Aviso legal</a> &nbsp;·&nbsp; <a href="#" style="color:inherit;text-decoration:underline">Privacidad</a></span>
+        <span>© 2025 Natura Home · All rights reserved</span>
+        <span><a href="#" style="color:inherit;text-decoration:underline">Legal notice</a> &nbsp;·&nbsp; <a href="#" style="color:inherit;text-decoration:underline">Privacy policy</a></span>
       </div>
     </div>
   </footer>
@@ -963,7 +943,7 @@
       cartCount.classList.add('show');
       cartCount.style.animation = 'none'; cartCount.offsetHeight; cartCount.style.animation = 'cartBounce 0.4s ease';
       const orig = addCartBtn.innerHTML;
-      addCartBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Añadido';
+      addCartBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Added';
       addCartBtn.style.background = 'var(--sage)';
       addCartBtn.disabled = true;
       setTimeout(() => { addCartBtn.innerHTML = orig; addCartBtn.style.background = ''; addCartBtn.disabled = false; }, 1800);
